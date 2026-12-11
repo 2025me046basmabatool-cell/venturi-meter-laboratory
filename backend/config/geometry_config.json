@@ -1,0 +1,44 @@
+{
+  "_comment": "ALL DIMENSIONS IN MILLIMETRES (the program converts to metres). INNER (flow) dimensions. Taken from your drawings and measured on your STL files (see README section 3).",
+
+  "tube_length_mm": 300.0,
+
+  "lengths_mm": {
+    "inlet": 20.0,
+    "converging": 61.08,
+    "throat": 10.0,
+    "diverging": 40.46,
+    "outlet": 20.0
+  },
+
+  "shapes": {
+    "circular": {
+      "label": "Circular",
+      "inlet_mm": {"diameter": 25.0},
+      "throat_mm": {"diameter": 10.0},
+      "wall_mm": 1.5
+    },
+    "rectangular": {
+      "label": "Rectangular",
+      "inlet_mm": {"width": 31.33, "height": 15.67},
+      "throat_mm": {"width": 16.33, "height": 0.67},
+      "wall_mm": 1.0
+    },
+    "square": {
+      "label": "Square",
+      "inlet_mm": {"side": 22.16},
+      "throat_mm": {"side": 7.16},
+      "wall_mm": 1.5
+    }
+  },
+
+  "taps": [
+    {"name": "P1", "description": "Inlet straight",      "x_mm": 10.0},
+    {"name": "P2", "description": "Converging cone",     "x_mm": 38.0},
+    {"name": "P3", "description": "Converging cone",     "x_mm": 62.0},
+    {"name": "P4", "description": "Throat (centre)",     "x_mm": 86.08},
+    {"name": "P5", "description": "Diverging cone",      "x_mm": 106.0},
+    {"name": "P6", "description": "Diverging cone",      "x_mm": 124.0},
+    {"name": "P7", "description": "Outlet straight",     "x_mm": 141.5}
+  ]
+}

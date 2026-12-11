@@ -1,0 +1,7 @@
+# Render.com blueprint: ONE web service serves the API and the website (simplest, one public URL).
+services:
+  - type: web
+    name: venturi-lab
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
